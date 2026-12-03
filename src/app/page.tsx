@@ -1,6 +1,6 @@
 import { Sidebar } from '@/components/sidebar';
 import { TopBar } from '@/components/top-bar';
-import { KanbanBoard } from '@/components/kanban-board';
+import { MainContent } from '@/components/main-content';
 
 export default function Home() {
   return (
@@ -8,7 +8,7 @@ export default function Home() {
       <Sidebar />
       <div className="flex-1 flex flex-col overflow-hidden">
         <TopBar />
-        <KanbanBoard />
+        <MainContent />
       </div>
     </div>
   );
