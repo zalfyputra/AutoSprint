@@ -15,10 +15,6 @@ A simpler and faster AI-driven task management web app.
 - Supabase (Auth, PostgreSQL, Real-time)
 - Prisma ORM
 
-**AI Integration**
-- Vercel AI SDK
-- OpenAI/Anthropic API
-
 ## Features
 
 ### Implemented
@@ -38,37 +34,6 @@ A simpler and faster AI-driven task management web app.
 - Backend API
 - Database persistence
 - Authentication
-
-## Getting Started
-
-Install dependencies:
-```bash
-npm install
-```
-
-Run dev server:
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000)
-
-## Project Structure
-
-```
-src/
-├── app/
-│   ├── layout.tsx       # Root layout, dark mode
-│   ├── page.tsx         # Home page
-│   └── globals.css      # Tailwind + theme
-├── components/
-│   ├── ui/              # Shadcn components
-│   ├── sidebar.tsx      # Left navigation
-│   ├── top-bar.tsx      # Search + avatar
-│   ├── kanban-board.tsx # Board layout
-│   └── task-card.tsx    # Individual tasks
-└── lib/                 # Utils
-```
 
 ## Development
 
