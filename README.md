@@ -13,14 +13,14 @@ A simpler and faster task management app.
 
 **State**
 - Local-first task store via `useSyncExternalStore`
-- `localStorage` persistence (no backend required yet)
+- `localStorage` persistence
 
-**AI**
+**Powered by AI**
 - Rule-based "Suggested next" ranking
 - Local goal → task breakdown (template-based; no model wired)
 
 ## Features
-
+**Implemented**
 - Dark-mode interface with a dense kanban and list view
 - Drag-and-drop between columns, plus keyboard-accessible "Move to" menus
 - Task drawer: status, priority, assignee, due date, notes, subtasks, comments
@@ -31,7 +31,7 @@ A simpler and faster task management app.
 - Responsive: collapsible mobile sidebar, snap-scrolling board, create FAB
 - Empty states, live-region announcements, and overdue highlighting
 
-### Planned
+**Planned**
 - Backend API + database (Supabase + Prisma)
 - Real LLM integration for breakdown and prioritization
 - Multi-user workspaces and real-time sync
